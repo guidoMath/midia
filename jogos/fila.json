@@ -2,13 +2,6 @@
  "posts": [
   {
    "data": "2026-11-28",
-   "hora": "12:10",
-   "pasta": "cara-a-cara-b",
-   "jogo": "Cara a Cara",
-   "legenda": "CARA A CARA: links das lojas na bio (publi)\nNo Cara a Cara cada um tem um personagem secreto. Na sua vez, você faz uma pergunta de sim ou não e abaixa quem não combina, ou chuta no lugar da pergunta.\nChute certo ganha. Chute errado perde na hora.\nPara 2 jogadores.\nVocê chutaria com o tabuleiro inteiro de pé?\n#caraacara #jogodetabuleiro #jogosdetabuleiro #jogosdemesa #noitedejogos #boardgame"
-  },
-  {
-   "data": "2026-11-28",
    "hora": "18:10",
    "pasta": "dobble-c",
    "jogo": "Dobble",
@@ -20,10 +13,45 @@
    "pasta": "catan-b",
    "jogo": "Catan",
    "legenda": "Comenta CATAN que eu te mando o link (publi)\nOs links das lojas estão na bio.\nNo Catan você rola os dados, junta recurso e negocia com a mesa inteira.\nQuando sai 7, quem rolou leva o ladrão pro hexágono do rival e ainda puxa uma carta dele.\nVence quem chega primeiro a 10 pontos.\nVocê roubaria do amigo que está ganhando ou do que não quis trocar?\n#catan #jogodetabuleiro #boardgame #jogosdetabuleiro #noitedejogos"
+  },
+  {
+   "data": "2026-11-29",
+   "hora": "09:00",
+   "pasta": "uno-flip-a",
+   "jogo": "UNO Flip",
+   "legenda": "UNO FLIP: links das lojas na bio (publi)\nO baralho tem dois lados, e uma carta vira tudo: a pilha, o monte e a mão de todo mundo.\nDo lado escuro tem carta de comprar cinco.\nVocê jogaria o Flip ou guardaria pra hora certa?\n#uno #unoflip #jogodecartas #jogosdemesa #noitedejogos #boardgamebrasil"
+  },
+  {
+   "data": "2026-11-29",
+   "hora": "12:10",
+   "pasta": "uno-no-mercy-ritmo-v3",
+   "jogo": "UNO No Mercy",
+   "legenda": "UNO NO MERCY: links das lojas na bio (publi)\nDe 22 cartas pra 13 numa jogada só. Uma carta daqui manda embora todas as da mesma cor que estão na sua mão.\nE faz diferença, porque quem junta 25 cartas ou mais sai do jogo.\nQual cor você mais acumula na mão?\n#uno #unonomercy #jogodecartas #jogosdemesa #noitedejogos #boardgamebrasil"
+  },
+  {
+   "data": "2026-11-29",
+   "hora": "15:10",
+   "pasta": "carcassonne-ritmo-a",
+   "jogo": "Carcassonne",
+   "legenda": "CARCASSONNE: links das lojas na bio (publi)\nCada um compra uma peça por vez, encaixa no mapa e decide se põe um boneco nela.\nCidade fechada vale 2 pontos por peça. Se ela tem bonecos de dois jogadores, quem tem mais bonecos leva os pontos, e no empate os dois levam.\nVocê dividiria a cidade ou buscaria a maioria?\n#carcassonne #jogodetabuleiro #boardgame #jogosdetabuleiro #boardgamesbrasil #noitedejogos"
+  },
+  {
+   "data": "2026-11-29",
+   "hora": "18:10",
+   "pasta": "ticket-to-ride-ritmo-a",
+   "jogo": "Ticket to Ride",
+   "legenda": "TICKET TO RIDE: links das lojas na bio (publi)\nCada jogador guarda bilhetes secretos, cada um com duas cidades pra ligar com os próprios vagões.\nRota ocupada fica com um jogador só, então dá pra travar o caminho do outro. E bilhete que não fecha desconta os pontos dele no fim.\nVocê daria a volta ou travaria alguém de volta?\n#tickettoride #jogodetabuleiro #boardgame #jogosdetabuleiro #boardgamesbrasil #noitedejogos"
+  },
+  {
+   "data": "2026-11-29",
+   "hora": "21:10",
+   "pasta": "exploding-kittens-a",
+   "jogo": "Exploding Kittens",
+   "legenda": "EXPLODING KITTENS: links das lojas na bio (publi)\nAqui a vez termina com você comprando uma carta do monte. Comprou o gatinho explosivo sem a carta que desarma, saiu do jogo.\nQuem desarma devolve o gatinho pro monte onde quiser, sem ninguém ver. Até bem em cima, pro próximo.\nPensando no amigo secreto: você botaria o gatinho em cima pra quem?\n#explodingkittens #jogodecartas #jogosdemesa #noitedejogos #amigosecreto #boardgamebrasil"
   }
  ],
  "ultimo": {
-  "pasta": "uno-no-mercy-c",
-  "jogo": "UNO No Mercy"
+  "pasta": "cara-a-cara-b",
+  "jogo": "Cara a Cara"
  }
 }

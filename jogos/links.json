@@ -5,7 +5,7 @@
    "palavra": "TICKET TO RIDE",
    "link": "https://s.shopee.com.br/AAJ280nV5H",
    "preco": "R$ 449,99",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B0iLZxf4w",
    "foto": "caixas/ticket-to-ride.jpg"
   },
@@ -14,7 +14,7 @@
    "palavra": "CARCASSONNE",
    "link": "https://s.shopee.com.br/1gKU0ObwMG",
    "preco": "R$ 279,51",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B0eYnjLbE",
    "foto": "caixas/carcassonne.jpg"
   },
@@ -22,8 +22,8 @@
    "jogo": "Catan",
    "palavra": "CATAN",
    "link": "https://s.shopee.com.br/5fqclkidpY",
-   "preco": "R$ 329,99",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "preco": "R$ 319,99",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B07dZWhU7",
    "foto": "caixas/catan.jpg"
   },
@@ -32,7 +32,7 @@
    "palavra": "DOBBLE",
    "link": "https://s.shopee.com.br/5AuMAq68B7",
    "preco": "R$ 79,99",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B09VlS4r0",
    "foto": "caixas/dobble.jpg"
   },
@@ -41,7 +41,7 @@
    "palavra": "WAR",
    "link": "https://s.shopee.com.br/1qduCialSI",
    "preco": "R$ 171,99",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B00nadkqi",
    "foto": "caixas/war.jpg"
   },
@@ -50,7 +50,7 @@
    "palavra": "CARA A CARA",
    "link": "https://s.shopee.com.br/7fbh9RackX",
    "preco": "R$ 97,00",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B02tGp8b9",
    "foto": "caixas/cara-a-cara.jpg"
   },
@@ -59,7 +59,7 @@
    "palavra": "UNO",
    "link": "https://s.shopee.com.br/5fqclm3p9J",
    "preco": "R$ 22,99",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B0hdDzmZ5",
    "foto": "caixas/uno.jpg"
   },
@@ -68,9 +68,27 @@
    "palavra": "NO MERCY",
    "link": "https://s.shopee.com.br/20xKP2dmSy",
    "preco": "R$ 39,90",
-   "coleta": "2026-11-26T09:21:33-03:00",
+   "coleta": "2026-11-28T17:35:19-03:00",
    "amazon": "https://link.amazon/B03wLpxFy",
    "foto": "caixas/uno-no-mercy.jpg"
+  },
+  {
+   "jogo": "UNO Flip",
+   "palavra": "FLIP",
+   "link": "https://s.shopee.com.br/1gKXk7oqw8",
+   "preco": "R$ 55,89",
+   "coleta": "2026-11-28T17:35:19-03:00",
+   "amazon": "https://link.amazon/B01qgGFIg",
+   "foto": "caixas/uno-flip.jpg"
+  },
+  {
+   "jogo": "Exploding Kittens",
+   "palavra": "KITTENS",
+   "link": "https://s.shopee.com.br/5AuPYjC6fJ",
+   "preco": "R$ 193,81",
+   "coleta": "2026-11-28T17:35:19-03:00",
+   "amazon": "https://link.amazon/A07bCiHac",
+   "foto": "caixas/exploding-kittens.jpg"
   }
  ]
 }
