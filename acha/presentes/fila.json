@@ -1,0 +1,13 @@
+{
+ "regra": "um post por data+hora; video e capa relativos a acha/presentes/; quem escreve é a produção da Acha (dados/presente/receita-producao.md no agentes)",
+ "posts": [
+  {
+   "data": "2026-11-30",
+   "hora": "20:10",
+   "pasta": "cunhado-50",
+   "video": "2026-11-30/cunhado-50.mp4",
+   "capa": "2026-11-30/cunhado-50.jpg",
+   "legenda": "Comenta CHURRASCO que eu te mando os 3 links (publi)\n\n3 presentes pro cunhado do churrasco, cada um até R$ 50:\n1. Luva térmica que aguenta 350° (segundo o anúncio)\n2. Avental de lona impermeável\n3. Tábua de bambu com 2 facas e garfo de queijo\n\nQual ele usaria primeiro?\n\n#presente #amigosecreto #churrasco #presentedenatal"
+  }
+ ]
+}
