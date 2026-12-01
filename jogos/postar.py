@@ -44,20 +44,24 @@ try:
 except Exception: capa = None
 if ensaio: print(f"[ENSAIO] publicaria {p['pasta']} em {dia} {hora}\n[ENSAIO] {video}\n[ENSAIO] capa: {capa}\n[ENSAIO] legenda:\n{leg}"); sys.exit(0)
 c = None
-for tentativa in ([capa, None] if capa else [None]):
+rodadas = ([capa, None] if capa else [None]) + ["nova"]   # "nova": 2 min depois, sem capa, quando a Meta der erro (visto em 01/12, erro 2207076)
+for i, tentativa in enumerate(rodadas):
+    ultima = i == len(rodadas) - 1
+    if tentativa == "nova":
+        print("a Meta falhou; nova tentativa em 2 minutos, sem capa"); time.sleep(120); tentativa = None
     campos = {"media_type": "REELS", "video_url": video, "caption": leg, "share_to_feed": "true"}
     if tentativa: campos["cover_url"] = tentativa
     c = http(G + f"/{IG}/media", urllib.parse.urlencode(campos).encode())
     if "id" not in c:
-        if tentativa: print("com capa falhou ao criar; tentando sem capa: " + json.dumps(c)[:150]); continue
-        sai("falhou ao criar o post: " + json.dumps(c)[:200], True)
+        if not ultima: print("falhou ao criar; tentando de novo: " + json.dumps(c)[:150]); continue
+        sai("falhou ao criar o post (depois de tentar de novo): " + json.dumps(c)[:200], True)
     s = {}
     for _ in range(60):
         time.sleep(8); s = http(G + f"/{c['id']}?fields=status_code,status")
         if s.get("status_code") in ("FINISHED", "ERROR"): break
     if s.get("status_code") == "FINISHED": capa = tentativa; break
-    if s.get("status_code") == "ERROR" and tentativa: print("a Meta recusou com capa; tentando sem capa: " + json.dumps(s)[:150]); continue
-    if s.get("status_code") == "ERROR": sai("a Meta recusou o vídeo: " + json.dumps(s)[:200], True)
+    if s.get("status_code") == "ERROR" and not ultima: print("a Meta recusou; tentando de novo: " + json.dumps(s)[:150]); continue
+    if s.get("status_code") == "ERROR": sai("a Meta recusou o vídeo (depois de tentar de novo): " + json.dumps(s)[:200], True)
     sai("o vídeo não ficou pronto em 8 minutos; não publiquei", True)
 pub = http(G + f"/{IG}/media_publish", urllib.parse.urlencode({"creation_id": c["id"]}).encode())
 if "id" not in pub: sai("falhou ao publicar: " + json.dumps(pub)[:200], True)
