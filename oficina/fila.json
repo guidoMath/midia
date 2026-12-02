@@ -1,1 +1,13 @@
-{"regra":"um post por data+hora; video e capa relativos a oficina/; quem escreve é o operador da Oficina","posts":[]}
+{
+ "regra": "um post por data+hora; video e capa relativos a oficina/; quem escreve é o operador da Oficina",
+ "posts": [
+  {
+   "data": "2026-12-02",
+   "hora": "09:00",
+   "pasta": "chave-impacto-a",
+   "video": "2026-12-02/chave-impacto-a.mp4",
+   "capa": "2026-12-02/chave-impacto-a.jpg",
+   "legenda": "Tem um martelo escondido dentro dessa chave de impacto 🔧 Link na bio (publi)\n\nPor dentro: motor sem escovas, engrenagens planetárias e um martelo que bate na bigorna, várias vezes por segundo. É isso que faz o impacto.\nNo kit: impacto, furação e parafusamento, com maleta.\n\nAnimação 3D ilustrativa. Preço do dia no link da bio.\n\nVocê usaria pra quê?\n\n#ferramentas #oficina #chavedeimpacto #ferramentaseletricas"
+  }
+ ]
+}
