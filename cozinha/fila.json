@@ -1,0 +1,7 @@
+{
+ "regra": "um post por data+hora; pasta = dados/cozinha/videos/<pasta> no agentes; só entra na página o que está aqui; quem escreve é o operador da Cozinha",
+ "posts": [
+  {"data": "2026-12-09", "hora": "11:48", "pasta": "cz_r13", "post": "https://www.instagram.com/reel/Dgu1FcyIqmp/"},
+  {"data": "2026-12-10", "hora": "11:47", "pasta": "cz_r12"}
+ ]
+}
